@@ -1,0 +1,75 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Firebase / Service Account credentials
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Firebase / Service Account credentials
+projects-bbdba-firebase-adminsdk-fbsvc-5e6335fc5c.json
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Node.js / Frontend / Backend
+node_modules/
+dist/
+dist-ssr/
+*.local
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*firebase-adminsdk*.json
+serviceAccountKey.json
+
+# Node.js / Frontend / Backend
+node_modules/
+dist/
+dist-ssr/
+*.local
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
