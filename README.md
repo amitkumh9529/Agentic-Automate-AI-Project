@@ -1,6 +1,6 @@
-# AutoMate AI
+# Veloce AI
 
-AutoMate AI is a full-stack agentic AI workspace that lets users create custom AI agents, chat with persistent conversation memory, analyze uploaded images, and automate actions across **Gmail**, **Google Calendar**, and **Instagram** using **LangGraph** human-in-the-loop approval workflows and a **Model Context Protocol (MCP)** tool server.
+Veloce AI is a full-stack agentic AI workspace that lets users create custom AI agents, chat with persistent conversation memory, analyze uploaded images, and automate actions across **Gmail**, **Google Calendar**, and **Instagram** using **LangGraph** human-in-the-loop approval workflows and a **Model Context Protocol (MCP)** tool server.
 
 ---
 
@@ -126,17 +126,22 @@ flowchart LR
 │       ├── deductCredits.js             # Atomic MongoDB credit deduction helper
 │       └── encrypt.js                   # AES-256-GCM encrypt/decrypt helpers
 └── frontend/
-    ├── index.html
-    ├── package.json
-    ├── vite.config.js                   # Vite + React + Tailwind v4 + "@" alias
-    └── src/
-        ├── App.jsx                      # Client routes & auth gating
-        ├── api.js                       # Axios instance (withCredentials: true)
-        ├── firebase.js                  # Firebase client initialization & GoogleAuthProvider
-        ├── main.jsx                     # Redux Provider & app mount
-        ├── components/
-        │   ├── login-form.jsx           # Google popup login card
-        │   └── ui/                      # Reusable UI primitives
+│   ├── public/favicon.svg               # Veloce AI SVG favicon
+│   ├── index.html
+│   ├── package.json
+│   ├── vite.config.js                   # Vite + React + Tailwind v4 + "@" alias
+│   └── src/
+│       ├── App.jsx                      # Client routes & auth gating
+│       ├── api.js                       # Axios instance (withCredentials: true)
+│       ├── firebase.js                  # Firebase client initialization & GoogleAuthProvider
+│       ├── main.jsx                     # Redux Provider & app mount
+│       ├── lib/
+│       │   ├── theme.js                 # Shared midnight indigo-violet gradient styles
+│       │   └── utils.js
+│       ├── components/
+│       │   ├── VeloceLogo.jsx           # Custom geometric Veloce AI SVG logo
+│       │   ├── login-form.jsx           # Google popup login card
+│       │   └── ui/                      # Reusable UI primitives
         ├── features/
         │   ├── auth.js                  # Auth API calls
         │   ├── chat.js                  # Chat, agent chat & approval API calls
